@@ -1,0 +1,36 @@
+{
+  "status": "PRIMARY_CANDIDATE_COMPLETE_RETURN_FOR_REVIEW",
+  "registered": 77,
+  "accepted": 77,
+  "groups": {
+    "P": {
+      "registered": 33,
+      "accepted": 33,
+      "status_counts": {
+        "NEW_CERTIFIED": 33
+      }
+    },
+    "P_LEX": {
+      "registered": 10,
+      "accepted": 10,
+      "status_counts": {
+        "NEW_CERTIFIED": 10
+      }
+    },
+    "M": {
+      "registered": 30,
+      "accepted": 30,
+      "status_counts": {
+        "NEW_CERTIFIED": 30
+      }
+    },
+    "FIG": {
+      "registered": 4,
+      "accepted": 4,
+      "status_counts": {
+        "REUSED_CERTIFIED_WITNESS": 2,
+        "NEW_CERTIFIED": 2
+      }
+    }
+  }
+}

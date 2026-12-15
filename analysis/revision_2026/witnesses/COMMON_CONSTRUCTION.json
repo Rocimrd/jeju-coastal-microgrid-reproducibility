@@ -1,0 +1,36 @@
+{
+  "W050-H05000": {
+    "method": "returned_inner_pair",
+    "sources": [
+      "E_COMMON__W050-H05000__eps01000_inner_cap__PAIR__common"
+    ],
+    "attempt": 1
+  },
+  "W050-H08000": {
+    "method": "RO_capacity_only_adjustment",
+    "sources": [
+      "E_PILOT__W050-H08000__eps00500__C1__minro",
+      "E_PILOT__W050-H08000__eps00500__C2__maxro"
+    ],
+    "attempts": [
+      2,
+      2
+    ],
+    "K_RO": 53.89002799889877
+  },
+  "W100-H01000": {
+    "method": "convex_combination_continuous_then_reconstruct_binary_modes",
+    "sources": [
+      "REPLAY__W100-H01000__base__C1__economic",
+      "REPLAY__W100-H01000__base__C2__economic",
+      "E_PILOT__W100-H01000__eps00100__C2__maxro"
+    ],
+    "attempts": [
+      1,
+      1,
+      1
+    ],
+    "weight": 0.6646502291050133,
+    "K_RO": 102.0075288668553
+  }
+}

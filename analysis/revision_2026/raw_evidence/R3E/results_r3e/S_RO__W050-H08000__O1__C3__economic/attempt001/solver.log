@@ -1,0 +1,59 @@
+Version identifier: 22.1.2.0 | 2024-11-25 | 0edbb82fd
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 4
+CPXPARAM_Parallel                                1
+CPXPARAM_RandomSeed                              42
+CPXPARAM_Simplex_Tolerances_Feasibility          1e-08
+CPXPARAM_TimeLimit                               900
+CPXPARAM_MIP_Tolerances_MIPGap                   9.0000000000000006e-05
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Tried aggregator 2 times.
+MIP Presolve eliminated 167264 rows and 45789 columns.
+MIP Presolve added 357 rows and 0 columns.
+MIP Presolve modified 7395 coefficients.
+Aggregator did 52701 substitutions.
+Reduced MIP has 130797 rows, 173079 columns, and 426225 nonzeros.
+Reduced MIP has 52385 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.53 sec. (607.42 ticks)
+Found incumbent of value 7.2948506e+09 after 0.89 sec. (1020.27 ticks)
+Probing fixed 1 vars, tightened 8233 bounds.
+Probing time = 0.17 sec. (52.81 ticks)
+Tried aggregator 2 times.
+Detecting symmetries...
+MIP Presolve eliminated 2 rows and 4 columns.
+MIP Presolve modified 8589 coefficients.
+Aggregator did 1 substitutions.
+Reduced MIP has 130794 rows, 173074 columns, and 426216 nonzeros.
+Reduced MIP has 52384 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.28 sec. (342.08 ticks)
+Probing fixed 0 vars, tightened 5 bounds.
+Probing time = 0.09 sec. (29.69 ticks)
+Clique table members: 119647.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 3.64 sec. (6133.55 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                       7.29485e+09   1.66566e+07            99.77%
+      0     0   1.87189e+07   218   7.29485e+09   1.87189e+07    34310   99.74%
+*     0+    0                       1.87542e+07   1.87189e+07             0.19%
+*     0+    0                       1.87527e+07   1.87189e+07             0.18%
+      0     0   1.87189e+07    12   1.87527e+07      Cuts: 36    34334    0.18%
+*     0+    0                       1.87189e+07   1.87189e+07             0.00%
+
+Flow cuts applied:  10
+Mixed integer rounding cuts applied:  10
+Lift and project cuts applied:  3
+Gomory fractional cuts applied:  13
+
+Root node processing (before b&c):
+  Real time             =    7.91 sec. (12605.26 ticks)
+Parallel b&c, 4 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    7.91 sec. (12605.26 ticks)

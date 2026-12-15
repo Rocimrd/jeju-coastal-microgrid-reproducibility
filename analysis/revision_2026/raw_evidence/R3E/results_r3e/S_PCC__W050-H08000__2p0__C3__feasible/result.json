@@ -1,0 +1,34 @@
+{
+  "classification": "ANALYTICAL_INFEASIBLE",
+  "job": {
+    "group": "S_PCC",
+    "case": "W050-H08000",
+    "variant": "2p0",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "pcc": 2.0
+  },
+  "fixed_capacities": [
+    71.09798218115553,
+    29.023179367936212,
+    0.6858905788023679,
+    2.4434851869834353,
+    49.235800510652254,
+    1002.0967853342727,
+    42.73709304604845,
+    46096.479800383604,
+    0.3700300721425569
+  ],
+  "interval_0based_halfopen": [
+    4254,
+    5853
+  ],
+  "cumulative_overload_m3": 5351.852670280947,
+  "storage_margin_m3": 1471.1786323355827,
+  "unserved_water_equiv_lower_bound_m3": 3880.664037945364,
+  "guard_m3": 0.01,
+  "reason": "necessary combined water/H2 stock balance violated even with relaxed electric power and zero FC consumption",
+  "dependency": "S_PCC__W050-H08000__2p0__C2__economic"
+}

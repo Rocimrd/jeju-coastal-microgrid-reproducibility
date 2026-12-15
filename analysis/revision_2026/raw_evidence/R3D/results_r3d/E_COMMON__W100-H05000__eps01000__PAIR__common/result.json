@@ -1,0 +1,60 @@
+{
+  "classification": "COMMON_INNER_WITNESS",
+  "job": {
+    "group": "E_COMMON",
+    "case": "W100-H05000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  "ranges": [
+    [
+      100.797847574376,
+      105.76360427336
+    ],
+    [
+      97.9252772448668,
+      102.569527400915
+    ]
+  ],
+  "fixed_k": 101.6836874876455,
+  "caps": {
+    "C1": {
+      "U": 12347390.3303534,
+      "L_raw": 12347390.3303633,
+      "L_conservative": 12347390.3293534,
+      "epsilon": 0.0001,
+      "C_U": 12348625.069386436,
+      "C_L": 12348625.068386335,
+      "absolute_slack": 1234.73903303534
+    },
+    "C2": {
+      "U": 12325803.4499669,
+      "L_raw": 12325803.4499693,
+      "L_conservative": 12325803.4489669,
+      "epsilon": 0.0001,
+      "C_U": 12327036.030311897,
+      "C_L": 12327036.029311797,
+      "absolute_slack": 1232.58034499669
+    }
+  },
+  "records": {
+    "C1": {
+      "classification": "NEW_CERTIFIED",
+      "precise_incumbent": 12347984.674068084,
+      "best_bound": 12347984.674067497,
+      "attempt_path": "E_COMMON__W100-H05000__eps01000__PAIR__common/attempt001",
+      "solver_status": "OPTIMAL"
+    },
+    "C2": {
+      "classification": "NEW_CERTIFIED",
+      "precise_incumbent": 12326262.753944492,
+      "best_bound": 12326262.753944397,
+      "attempt_path": "E_COMMON__W100-H05000__eps01000__PAIR__common/attempt002",
+      "solver_status": "OPTIMAL"
+    }
+  },
+  "note": "Failure at this fixed k does not disprove common RO elsewhere."
+}

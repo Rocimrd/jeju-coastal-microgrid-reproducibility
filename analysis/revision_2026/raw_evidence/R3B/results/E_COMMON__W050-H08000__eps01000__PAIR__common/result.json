@@ -1,0 +1,43 @@
+{
+  "job": {
+    "group": "E_COMMON",
+    "case": "W050-H08000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  "classification": "SEPARATED_BY_BOUND",
+  "ranges": [
+    [
+      52.7501288860498,
+      56.5888682494627
+    ],
+    [
+      47.6932111840828,
+      51.7128977353098
+    ]
+  ],
+  "caps": [
+    {
+      "U": 18139833.6242438,
+      "L_raw": 18139833.6242533,
+      "L_conservative": 18139833.6232438,
+      "epsilon": 0.0001,
+      "C_U": 18141647.607606225,
+      "C_L": 18141647.606606126,
+      "absolute_slack": 1813.98336242438
+    },
+    {
+      "U": 18105573.7177001,
+      "L_raw": 18105573.7177029,
+      "L_conservative": 18105573.716700103,
+      "epsilon": 0.0001,
+      "C_U": 18107384.27507187,
+      "C_L": 18107384.27407177,
+      "absolute_slack": 1810.5573717700101
+    }
+  ],
+  "backend": "archive_and_or_cplex"
+}

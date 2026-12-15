@@ -1,0 +1,517 @@
+[
+  {
+    "case": "W050-H05000",
+    "eps": 1e-05,
+    "classification": "SEPARATED_BY_OUTER_BOUND",
+    "range_C1": [
+      52.32027899638864,
+      53.29580512746535
+    ],
+    "range_C2": [
+      49.55456825375136,
+      50.33866861494754
+    ],
+    "separation_m3_h": 1.9816103814411008,
+    "details": null
+  },
+  {
+    "case": "W050-H05000",
+    "eps": 5e-05,
+    "classification": "SEPARATED_BY_OUTER_BOUND",
+    "range_C1": [
+      51.7683918157089,
+      54.01819036170885
+    ],
+    "range_C2": [
+      48.89191572668013,
+      50.91450618782501
+    ],
+    "separation_m3_h": 0.8538856278838907,
+    "details": null
+  },
+  {
+    "case": "W050-H05000",
+    "eps": 0.0001,
+    "classification": "COMMON_INNER_WITNESS",
+    "range_C1": [
+      51.3899943813813,
+      54.6083719717795
+    ],
+    "range_C2": [
+      48.4646921230366,
+      51.4838993128079
+    ],
+    "separation_m3_h": -0.09390493142660006,
+    "details": [
+      {
+        "form": "C1",
+        "K_RO": 51.437081268634515,
+        "physical_max": 1.5306341083487496e-08,
+        "row_max": 1.5306341083487496e-08,
+        "bound_max": 0.0,
+        "integer_max": 0.0,
+        "pass_": true,
+        "cost": 11992682.5064709,
+        "inner_cap": 11992682.516471712,
+        "inner_margin": 0.010000811889767647,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      },
+      {
+        "form": "C2",
+        "K_RO": 51.437081268634515,
+        "physical_max": 1.1108284070360241e-08,
+        "row_max": 1.1106749298051e-08,
+        "bound_max": 0.0,
+        "integer_max": 0.0,
+        "pass_": true,
+        "cost": 11971163.284393238,
+        "inner_cap": 11971163.294393476,
+        "inner_margin": 0.010000238195061684,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      }
+    ]
+  },
+  {
+    "case": "W050-H05000",
+    "eps": 0.0005,
+    "classification": "COMMON_INNER_WITNESS",
+    "range_C1": [
+      50.15512846697839,
+      58.22626727152663
+    ],
+    "range_C2": [
+      47.00955712478053,
+      55.01948888677871
+    ],
+    "separation_m3_h": -4.86436041980032,
+    "details": [
+      {
+        "form": "C1",
+        "K_RO": 51.437081268634515,
+        "physical_max": 1.5306341083487496e-08,
+        "row_max": 1.5306341083487496e-08,
+        "bound_max": 0.0,
+        "integer_max": 0.0,
+        "pass_": true,
+        "cost": 11992682.5064709,
+        "inner_cap": 11997479.109818965,
+        "inner_margin": 4796.603348065168,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      },
+      {
+        "form": "C2",
+        "K_RO": 51.437081268634515,
+        "physical_max": 1.1108284070360241e-08,
+        "row_max": 1.1106749298051e-08,
+        "bound_max": 0.0,
+        "integer_max": 0.0,
+        "pass_": true,
+        "cost": 11971163.284393238,
+        "inner_cap": 11975951.28091258,
+        "inner_margin": 4787.996519342065,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      }
+    ]
+  },
+  {
+    "case": "W050-H05000",
+    "eps": 0.001,
+    "classification": "COMMON_INNER_WITNESS",
+    "range_C1": [
+      49.173475215386134,
+      61.99814962310385
+    ],
+    "range_C2": [
+      46.03485588881635,
+      58.73475066421522
+    ],
+    "separation_m3_h": -9.561275448829086,
+    "details": [
+      {
+        "form": "C1",
+        "K_RO": 51.437081268634515,
+        "physical_max": 1.5306341083487496e-08,
+        "row_max": 1.5306341083487496e-08,
+        "bound_max": 0.0,
+        "integer_max": 0.0,
+        "pass_": true,
+        "cost": 11992682.5064709,
+        "inner_cap": 12003474.851503033,
+        "inner_margin": 10792.345032133162,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      },
+      {
+        "form": "C2",
+        "K_RO": 51.437081268634515,
+        "physical_max": 1.1108284070360241e-08,
+        "row_max": 1.1106749298051e-08,
+        "bound_max": 0.0,
+        "integer_max": 0.0,
+        "pass_": true,
+        "cost": 11971163.284393238,
+        "inner_cap": 11981936.264061462,
+        "inner_margin": 10772.97966822423,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      }
+    ]
+  },
+  {
+    "case": "W050-H08000",
+    "eps": 1e-05,
+    "classification": "SEPARATED_BY_OUTER_BOUND",
+    "range_C1": [
+      53.80358555698846,
+      54.908350536841816
+    ],
+    "range_C2": [
+      49.031227057963406,
+      50.32282984189235
+    ],
+    "separation_m3_h": 3.480755715096109,
+    "details": null
+  },
+  {
+    "case": "W050-H08000",
+    "eps": 5e-05,
+    "classification": "SEPARATED_BY_OUTER_BOUND",
+    "range_C1": [
+      53.04211902317229,
+      55.81363277257299
+    ],
+    "range_C2": [
+      48.245569661349066,
+      51.007869355875485
+    ],
+    "separation_m3_h": 2.0342496672968053,
+    "details": null
+  },
+  {
+    "case": "W050-H08000",
+    "eps": 0.0001,
+    "classification": "SEPARATED_BY_OUTER_BOUND",
+    "range_C1": [
+      52.7501288860498,
+      56.5888682494627
+    ],
+    "range_C2": [
+      47.6932111840828,
+      51.7128977353098
+    ],
+    "separation_m3_h": 1.0372311507399985,
+    "details": null
+  },
+  {
+    "case": "W050-H08000",
+    "eps": 0.0005,
+    "classification": "COMMON_INNER_WITNESS",
+    "range_C1": [
+      51.27014554406298,
+      61.49247919486329
+    ],
+    "range_C2": [
+      46.19628419947924,
+      56.47360315510381
+    ],
+    "separation_m3_h": -5.203457611040832,
+    "details": [
+      {
+        "form": "C1",
+        "K_RO": 53.89002799889877,
+        "physical_max": 5.795308766209928e-08,
+        "row_max": 5.795300239697099e-08,
+        "bound_max": 0.0,
+        "integer_max": 1.1102230246251565e-16,
+        "pass_": true,
+        "cost": 18142592.67405698,
+        "inner_cap": 18148903.540055424,
+        "inner_margin": 6310.865998443216,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      },
+      {
+        "form": "C2",
+        "K_RO": 53.89002799889877,
+        "physical_max": 9.840164238994475e-10,
+        "row_max": 9.840732673183084e-10,
+        "bound_max": 0.0,
+        "integer_max": 1.1102230246251565e-16,
+        "pass_": true,
+        "cost": 18112774.395426583,
+        "inner_cap": 18114626.503558453,
+        "inner_margin": 1852.1081318706274,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      }
+    ]
+  },
+  {
+    "case": "W050-H08000",
+    "eps": 0.001,
+    "classification": "COMMON_INNER_WITNESS",
+    "range_C1": [
+      49.85714080583258,
+      66.64005483435132
+    ],
+    "range_C2": [
+      44.89572582093343,
+      61.5329987835842
+    ],
+    "separation_m3_h": -11.675857977751619,
+    "details": [
+      {
+        "form": "C1",
+        "K_RO": 53.89002799889877,
+        "physical_max": 5.795308766209928e-08,
+        "row_max": 5.795300239697099e-08,
+        "bound_max": 0.0,
+        "integer_max": 1.1102230246251565e-16,
+        "pass_": true,
+        "cost": 18142592.67405698,
+        "inner_cap": 18157973.456867043,
+        "inner_margin": 15380.78281006217,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      },
+      {
+        "form": "C2",
+        "K_RO": 53.89002799889877,
+        "physical_max": 9.840164238994475e-10,
+        "row_max": 9.840732673183084e-10,
+        "bound_max": 0.0,
+        "integer_max": 1.1102230246251565e-16,
+        "pass_": true,
+        "cost": 18112774.395426583,
+        "inner_cap": 18123679.2904168,
+        "inner_margin": 10904.89499021694,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      }
+    ]
+  },
+  {
+    "case": "W100-H01000",
+    "eps": 1e-05,
+    "classification": "COMMON_INNER_WITNESS",
+    "range_C1": [
+      101.80008243823237,
+      102.87214253594183
+    ],
+    "range_C2": [
+      101.14382978095563,
+      102.29602007451999
+    ],
+    "separation_m3_h": -0.49593763628762133,
+    "details": [
+      {
+        "form": "C1",
+        "K_RO": 102.0075288668553,
+        "physical_max": 1.0458972354854268e-08,
+        "row_max": 1.0458961696713232e-08,
+        "bound_max": 0.0,
+        "integer_max": 1.1102230246251565e-16,
+        "pass_": true,
+        "cost": 4684826.402620279,
+        "inner_cap": 4684873.249881586,
+        "inner_margin": 46.84726130682975,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      },
+      {
+        "form": "C2",
+        "K_RO": 102.0075288668553,
+        "physical_max": 1.9915091797884088e-10,
+        "row_max": 1.9903723114111926e-10,
+        "bound_max": 0.0,
+        "integer_max": 0.0,
+        "pass_": true,
+        "cost": 4680338.85039942,
+        "inner_cap": 4680354.544800937,
+        "inner_margin": 15.694401517510414,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      }
+    ]
+  },
+  {
+    "case": "W100-H01000",
+    "eps": 5e-05,
+    "classification": "COMMON_INNER_WITNESS",
+    "range_C1": [
+      101.19126227366533,
+      104.04650805078336
+    ],
+    "range_C2": [
+      100.55021973187249,
+      103.40131985345042
+    ],
+    "separation_m3_h": -2.2100575797850865,
+    "details": [
+      {
+        "form": "C1",
+        "K_RO": 102.0075288668553,
+        "physical_max": 1.0458972354854268e-08,
+        "row_max": 1.0458961696713232e-08,
+        "bound_max": 0.0,
+        "integer_max": 1.1102230246251565e-16,
+        "pass_": true,
+        "cost": 4684826.402620279,
+        "inner_cap": 4685060.642937651,
+        "inner_margin": 234.24031737167388,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      },
+      {
+        "form": "C2",
+        "K_RO": 102.0075288668553,
+        "physical_max": 1.9915091797884088e-10,
+        "row_max": 1.9903723114111926e-10,
+        "bound_max": 0.0,
+        "integer_max": 0.0,
+        "pass_": true,
+        "cost": 4680338.85039942,
+        "inner_cap": 4680541.757110607,
+        "inner_margin": 202.90671118721366,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      }
+    ]
+  },
+  {
+    "case": "W100-H01000",
+    "eps": 0.0001,
+    "classification": "COMMON_INNER_WITNESS",
+    "range_C1": [
+      100.721812206973,
+      104.890767959077
+    ],
+    "range_C2": [
+      100.076612806925,
+      104.1972118617
+    ],
+    "separation_m3_h": -3.475399654726999,
+    "details": [
+      {
+        "form": "C1",
+        "K_RO": 102.0075288668553,
+        "physical_max": 1.0458972354854268e-08,
+        "row_max": 1.0458961696713232e-08,
+        "bound_max": 0.0,
+        "integer_max": 1.1102230246251565e-16,
+        "pass_": true,
+        "cost": 4684826.402620279,
+        "inner_cap": 4685294.884257732,
+        "inner_margin": 468.48163745272905,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      },
+      {
+        "form": "C2",
+        "K_RO": 102.0075288668553,
+        "physical_max": 1.9915091797884088e-10,
+        "row_max": 1.9903723114111926e-10,
+        "bound_max": 0.0,
+        "integer_max": 0.0,
+        "pass_": true,
+        "cost": 4680338.85039942,
+        "inner_cap": 4680775.772497692,
+        "inner_margin": 436.92209827248007,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      }
+    ]
+  },
+  {
+    "case": "W100-H01000",
+    "eps": 0.0005,
+    "classification": "COMMON_INNER_WITNESS",
+    "range_C1": [
+      98.82076265569923,
+      108.88186426192473
+    ],
+    "range_C2": [
+      98.1881872066249,
+      108.12526696334187
+    ],
+    "separation_m3_h": -9.304504307642645,
+    "details": [
+      {
+        "form": "C1",
+        "K_RO": 102.0075288668553,
+        "physical_max": 1.0458972354854268e-08,
+        "row_max": 1.0458961696713232e-08,
+        "bound_max": 0.0,
+        "integer_max": 1.1102230246251565e-16,
+        "pass_": true,
+        "cost": 4684826.402620279,
+        "inner_cap": 4687168.814818379,
+        "inner_margin": 2342.4121980993077,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      },
+      {
+        "form": "C2",
+        "K_RO": 102.0075288668553,
+        "physical_max": 1.9915091797884088e-10,
+        "row_max": 1.9903723114111926e-10,
+        "bound_max": 0.0,
+        "integer_max": 0.0,
+        "pass_": true,
+        "cost": 4680338.85039942,
+        "inner_cap": 4682647.895594381,
+        "inner_margin": 2309.0451949611306,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      }
+    ]
+  },
+  {
+    "case": "W100-H01000",
+    "eps": 0.001,
+    "classification": "COMMON_INNER_WITNESS",
+    "range_C1": [
+      97.40722271516654,
+      111.9326036521955
+    ],
+    "range_C2": [
+      96.75596381708246,
+      111.1812761713729
+    ],
+    "separation_m3_h": -13.77405345620636,
+    "details": [
+      {
+        "form": "C1",
+        "K_RO": 102.0075288668553,
+        "physical_max": 1.0458972354854268e-08,
+        "row_max": 1.0458961696713232e-08,
+        "bound_max": 0.0,
+        "integer_max": 1.1102230246251565e-16,
+        "pass_": true,
+        "cost": 4684826.402620279,
+        "inner_cap": 4689511.228019187,
+        "inner_margin": 4684.825398907997,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      },
+      {
+        "form": "C2",
+        "K_RO": 102.0075288668553,
+        "physical_max": 1.9915091797884088e-10,
+        "row_max": 1.9903723114111926e-10,
+        "bound_max": 0.0,
+        "integer_max": 0.0,
+        "pass_": true,
+        "cost": 4680338.85039942,
+        "inner_cap": 4684988.049465243,
+        "inner_margin": 4649.199065823108,
+        "water_shortage": 0.0,
+        "hydrogen_shortage": 0.0
+      }
+    ]
+  }
+]

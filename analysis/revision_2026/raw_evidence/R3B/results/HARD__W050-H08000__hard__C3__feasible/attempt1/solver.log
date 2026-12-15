@@ -1,0 +1,48 @@
+Version identifier: 22.1.2.0 | 2024-11-25 | 0edbb82fd
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 4
+CPXPARAM_Parallel                                1
+CPXPARAM_RandomSeed                              42
+CPXPARAM_Simplex_Tolerances_Feasibility          1e-08
+CPXPARAM_TimeLimit                               3600
+CPXPARAM_MIP_Tolerances_MIPGap                   9.9999999999999995e-07
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Tried aggregator 3 times.
+MIP Presolve eliminated 140477 rows and 65144 columns.
+MIP Presolve added 16274 rows and 0 columns.
+MIP Presolve modified 7396 coefficients.
+Aggregator did 43228 substitutions.
+Reduced MIP has 77854 rows, 110637 columns, and 256980 nonzeros.
+Reduced MIP has 25076 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.38 sec. (522.80 ticks)
+Probing fixed 0 vars, tightened 25151 bounds.
+Probing time = 0.11 sec. (60.27 ticks)
+Tried aggregator 2 times.
+Detecting symmetries...
+MIP Presolve eliminated 1 rows and 3 columns.
+MIP Presolve modified 8243 coefficients.
+Aggregator did 242 substitutions.
+Reduced MIP has 77611 rows, 110392 columns, and 256491 nonzeros.
+Reduced MIP has 25075 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.16 sec. (193.01 ticks)
+Probing fixed 0 vars, tightened 49 bounds.
+Probing time = 0.09 sec. (37.74 ticks)
+Clique table members: 349.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 0.16 sec. (239.41 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0    infeasible                                       1508         
+
+Root node processing (before b&c):
+  Real time             =    1.31 sec. (1776.15 ticks)
+Parallel b&c, 4 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    1.31 sec. (1776.15 ticks)

@@ -19,3 +19,7 @@ This release distinguishes direct source execution from machine-readable evidenc
 ## Not claimed
 
 This release does not claim that one root command regenerates every optimization case behind every figure and table. The central base source/project check, the hard-service diagnostic, and the epsilon-optimal audit have dedicated execution paths. Other analysis families are distributed as checked machine-readable outputs.
+
+## Extended evidence (v1.2.0)
+
+The new Python model source, its exact inputs, baseline dependencies, original run records, solution vectors, hourly dispatch and solver logs are provided under `analysis/revision_2026/`. A no-solver checker reconstructs the saved primal solutions. An optional single-case CPLEX command is separate. The historical runner source is supplied for inspection, not as a standalone end-to-end execution package. The no-solver checker does not independently reproduce a MIP optimality or infeasibility proof. The new evidence map takes precedence over historical numbering for the updated study.

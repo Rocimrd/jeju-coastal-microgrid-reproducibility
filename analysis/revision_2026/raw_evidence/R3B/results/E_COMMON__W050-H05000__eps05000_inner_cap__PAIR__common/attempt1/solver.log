@@ -1,0 +1,86 @@
+Version identifier: 22.1.2.0 | 2024-11-25 | 0edbb82fd
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 4
+CPXPARAM_Parallel                                1
+CPXPARAM_RandomSeed                              42
+CPXPARAM_Simplex_Tolerances_Feasibility          1e-08
+CPXPARAM_TimeLimit                               3600
+CPXPARAM_MIP_Tolerances_MIPGap                   9.9999999999999995e-07
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Tried aggregator 2 times.
+MIP Presolve eliminated 19958 rows and 29916 columns.
+MIP Presolve added 608 rows and 0 columns.
+MIP Presolve modified 6888 coefficients.
+Aggregator did 78847 substitutions.
+Reduced MIP has 392376 rows, 329255 columns, and 1227714 nonzeros.
+Reduced MIP has 52560 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.75 sec. (1237.61 ticks)
+Probing fixed 0 vars, tightened 30753 bounds.
+Probing time = 2.11 sec. (4670.02 ticks)
+Tried aggregator 1 time.
+Detecting symmetries...
+MIP Presolve modified 45633 coefficients.
+Reduced MIP has 392376 rows, 329255 columns, and 1227714 nonzeros.
+Reduced MIP has 52560 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.66 sec. (714.14 ticks)
+Probing time = 0.05 sec. (78.28 ticks)
+Clique table members: 274.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 36.47 sec. (100642.53 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+      0     0        0.0000   222                      0.0000       95         
+      0     0        0.0000   220                    Cuts: 29      114         
+Heuristic still looking.
+Heuristic still looking.
+Heuristic still looking.
+Heuristic still looking.
+Detecting symmetries...
+      0     2        0.0000   220                      0.0000      114         
+Elapsed time = 1164.92 sec. (2112695.85 ticks, tree = 0.02 MB, solutions = 0)
+      3     5        0.0000   217                      0.0000      119         
+      6     8        0.0000   214                      0.0000      122         
+     10    12        0.0000   210                      0.0000      126         
+     12     4        0.0000   220                      0.0000      188         
+     13     8        0.0000   217                      0.0000      194         
+     17    12        0.0000   213                      0.0000      199         
+     21    16        0.0000   209                      0.0000      203         
+     23    16        0.0000   208                      0.0000      345         
+     24    17        0.0000   208                      0.0000      363         
+     27    20        0.0000   205                      0.0000      409         
+Elapsed time = 1168.48 sec. (2118267.92 ticks, tree = 1.77 MB, solutions = 0)
+     30    32        0.0000   208                      0.0000      592         
+     32    34        0.0000   204                      0.0000      696         
+     37    37        0.0000   201                      0.0000      800         
+     41    43        0.0000   199                      0.0000      985         
+     42    37        0.0000   218                      0.0000     1303         
+     46    48        0.0000   255                      0.0000     2590         
+     57    59        0.0000   242                      0.0000     2614         
+     59    61        0.0000   242                      0.0000     2877         
+     60    44        0.0000   236                      0.0000     2117         
+     61    62        0.0000   240                      0.0000     2897         
+Elapsed time = 1296.56 sec. (2303940.03 ticks, tree = 4.78 MB, solutions = 0)
+     63    65        0.0000   237                      0.0000     4081         
+     70    72        0.0000   230                      0.0000     4122         
+     71    73        0.0000   229                      0.0000     4154         
+     75    77        0.0000   226                      0.0000     4328         
+     77    79        0.0000   224                      0.0000     4429         
+     78    80        0.0000   223                      0.0000     4489         
+     79    63        0.0000   197                      0.0000     4015         
+     80    79        0.0000   197                      0.0000     4470         
+
+Flow cuts applied:  5
+Mixed integer rounding cuts applied:  12
+
+Root node processing (before b&c):
+  Real time             = 1163.64 sec. (2106450.92 ticks)
+Parallel b&c, 4 threads:
+  Real time             =  745.51 sec. (1185369.58 ticks)
+  Sync time (average)   =   37.43 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) = 1909.16 sec. (3291820.50 ticks)

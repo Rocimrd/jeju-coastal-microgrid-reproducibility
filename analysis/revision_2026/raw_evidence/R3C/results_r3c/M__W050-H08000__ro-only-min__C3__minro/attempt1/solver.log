@@ -1,0 +1,52 @@
+Version identifier: 22.1.2.0 | 2024-11-25 | 0edbb82fd
+CPXPARAM_Read_DataCheck                          1
+CPXPARAM_Threads                                 4
+CPXPARAM_Parallel                                1
+CPXPARAM_RandomSeed                              42
+CPXPARAM_Simplex_Tolerances_Feasibility          1e-08
+CPXPARAM_TimeLimit                               3600
+CPXPARAM_MIP_Tolerances_MIPGap                   9.9999999999999995e-07
+CPXPARAM_MIP_Tolerances_Integrality              1e-08
+Tried aggregator 3 times.
+MIP Presolve eliminated 131697 rows and 65087 columns.
+MIP Presolve added 16271 rows and 0 columns.
+MIP Presolve modified 7396 coefficients.
+Aggregator did 40408 substitutions.
+Reduced MIP has 89451 rows, 113514 columns, and 280225 nonzeros.
+Reduced MIP has 25076 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.33 sec. (507.59 ticks)
+Found incumbent of value 400.000000 after 0.50 sec. (926.63 ticks)
+Probing fixed 0 vars, tightened 25207 bounds.
+Probing time = 0.12 sec. (62.25 ticks)
+Tried aggregator 2 times.
+Detecting symmetries...
+MIP Presolve modified 8243 coefficients.
+Aggregator did 240 substitutions.
+Reduced MIP has 89211 rows, 113274 columns, and 279745 nonzeros.
+Reduced MIP has 25076 binaries, 0 generals, 0 SOSs, and 0 indicators.
+Presolve time = 0.14 sec. (200.74 ticks)
+Probing fixed 0 vars, tightened 2 bounds.
+Probing time = 0.06 sec. (24.77 ticks)
+Clique table members: 317.
+MIP emphasis: balance optimality and feasibility.
+MIP search method: dynamic search.
+Parallel mode: deterministic, using up to 4 threads.
+Root relaxation solution time = 2.55 sec. (6826.72 ticks)
+
+        Nodes                                         Cuts/
+   Node  Left     Objective  IInf  Best Integer    Best Bound    ItCnt     Gap
+
+*     0+    0                          400.0000       49.8270            87.54%
+      0     0       81.7464  2054      400.0000       81.7464      179   79.56%
+*     0+    0                           81.7464       81.7464             0.00%
+      0     0        cutoff             81.7464       81.7464      179    0.00%
+Elapsed time = 7.51 sec. (14063.74 ticks, tree = 0.01 MB, solutions = 2)
+
+Root node processing (before b&c):
+  Real time             =    7.53 sec. (14073.34 ticks)
+Parallel b&c, 4 threads:
+  Real time             =    0.00 sec. (0.00 ticks)
+  Sync time (average)   =    0.00 sec.
+  Wait time (average)   =    0.00 sec.
+                          ------------
+Total (root+branch&cut) =    7.53 sec. (14073.34 ticks)

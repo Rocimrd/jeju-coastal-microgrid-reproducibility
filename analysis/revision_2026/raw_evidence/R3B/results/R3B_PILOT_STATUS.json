@@ -1,0 +1,38 @@
+{
+  "status": "HOLD",
+  "registered": 135,
+  "accepted": 114,
+  "groups": {
+    "E_PILOT": {
+      "registered": 48,
+      "accepted": 42,
+      "status_counts": {
+        "NEW_CERTIFIED": 42,
+        "UNRESOLVED": 6
+      }
+    },
+    "P": {
+      "registered": 22,
+      "accepted": 22,
+      "status_counts": {
+        "NEW_CERTIFIED": 22
+      }
+    },
+    "HARD": {
+      "registered": 50,
+      "accepted": 50,
+      "status_counts": {
+        "PROVEN_FEASIBLE": 28,
+        "PROVEN_INFEASIBLE": 20,
+        "ARCHIVE_FEASIBLE_WITNESS": 2
+      }
+    },
+    "E_COMMON": {
+      "registered": 15,
+      "accepted": 0,
+      "status_counts": {
+        "NOT_RUN": 15
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "backend": "cplex",
+  "version": "22.1.2.0",
+  "settings": {
+    "time_limit": 3600,
+    "threads": 4,
+    "deterministic_parallel": 1,
+    "seed": 42,
+    "mipgap": 1e-06,
+    "absmipgap": 1e-06,
+    "epint": 1e-08,
+    "eprhs": 1e-08
+  },
+  "solver_status": "PROVEN_INFEASIBLE",
+  "message": "integer infeasible",
+  "runtime_s": 1.9398782000007486,
+  "incumbent": null,
+  "solver_reported_objective": null,
+  "objective_rebuild_error": null,
+  "best_bound": null,
+  "relative_gap": null,
+  "residual": null,
+  "classification": "PROVEN_INFEASIBLE",
+  "objective_kind": "feasible",
+  "meta": {
+    "case": "W150-H08000",
+    "form": "C3",
+    "hard": true,
+    "cw": 100.0,
+    "ch": 2500.0,
+    "tank_price": 80.0,
+    "pcc": 1.5,
+    "ro_case": "O0",
+    "el": 49.9,
+    "bess_eta": 0.95,
+    "dg_curve": false,
+    "augment": null,
+    "fixed": [
+      75.7084998098865,
+      27.7168131938901,
+      1.50895870500353,
+      5.37566538657506,
+      150.700879450358,
+      4156.55308677757,
+      44.4495842436031,
+      46221.0362359445,
+      0.604139116402178
+    ]
+  },
+  "dimensions": [
+    245285,
+    219009,
+    642961
+  ],
+  "source_hash": "3acfea85afe0f472c571bda2d5d383e4d67648f0224369becb0bddd1149ba178",
+  "input_hash": "1cab7621e437fe2e6c9ac453da6ea8df991cc3b18f5b3bb6f3e44b00338b333b",
+  "parameter_hash": "31ccda915f3a5a184e09d43ec838d93af37c67c15f35f94690659bf51cbbc74b",
+  "job": {
+    "group": "HARD",
+    "case": "W150-H08000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  "attempt": 1
+}

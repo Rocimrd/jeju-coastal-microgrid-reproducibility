@@ -1,0 +1,34 @@
+{
+  "classification": "ANALYTICAL_INFEASIBLE",
+  "job": {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "320",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "tank_price": 320
+  },
+  "fixed_capacities": [
+    74.51633437772234,
+    27.47929385480598,
+    1.4231130969466932,
+    5.202256582854973,
+    50.01149859430953,
+    493.42515831408696,
+    44.01128182247312,
+    45812.43927696864,
+    0.5851436787308143
+  ],
+  "interval_0based_halfopen": [
+    4398,
+    5853
+  ],
+  "cumulative_overload_m3": 4135.586741541089,
+  "storage_margin_m3": 1009.866267553241,
+  "unserved_water_equiv_lower_bound_m3": 3125.710473987848,
+  "guard_m3": 0.01,
+  "reason": "necessary combined water/H2 stock balance violated even with relaxed electric power and zero FC consumption",
+  "dependency": "S_TANK__W050-H08000__320__C2__economic"
+}

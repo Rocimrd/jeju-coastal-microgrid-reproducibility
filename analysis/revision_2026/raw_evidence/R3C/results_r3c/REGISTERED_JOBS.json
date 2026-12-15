@@ -1,0 +1,5943 @@
+[
+  {
+    "group": "REPLAY",
+    "case": "W100-H01000",
+    "variant": "base",
+    "form": "C1",
+    "objective": "economic",
+    "fixed_archive": false
+  },
+  {
+    "group": "REPLAY",
+    "case": "W100-H01000",
+    "variant": "base",
+    "form": "C2",
+    "objective": "economic",
+    "fixed_archive": false
+  },
+  {
+    "group": "REPLAY",
+    "case": "W100-H01000",
+    "variant": "base",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true
+  },
+  {
+    "group": "REPLAY",
+    "case": "W050-H08000",
+    "variant": "base",
+    "form": "C1",
+    "objective": "economic",
+    "fixed_archive": false
+  },
+  {
+    "group": "REPLAY",
+    "case": "W050-H08000",
+    "variant": "base",
+    "form": "C2",
+    "objective": "economic",
+    "fixed_archive": false
+  },
+  {
+    "group": "REPLAY",
+    "case": "W050-H08000",
+    "variant": "base",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H01000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H01000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H03000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H03000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H05000",
+    "variant": "eps00100",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 1e-05,
+    "conditional": true
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H05000",
+    "variant": "eps00500",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 5e-05,
+    "conditional": true
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H05000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H05000",
+    "variant": "eps05000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0005,
+    "conditional": true
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H05000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H05000",
+    "variant": "eps10000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.001,
+    "conditional": true
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H08000",
+    "variant": "eps00100",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 1e-05,
+    "conditional": true
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H08000",
+    "variant": "eps00500",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 5e-05,
+    "conditional": true
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H08000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H08000",
+    "variant": "eps05000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0005,
+    "conditional": true
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W050-H08000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H08000",
+    "variant": "eps10000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W050-H10000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W050-H10000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W075-H01000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H01000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W075-H03000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H03000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W075-H05000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H05000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W075-H08000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H08000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W075-H10000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W075-H10000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W100-H01000",
+    "variant": "eps00100",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 1e-05,
+    "conditional": true
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W100-H01000",
+    "variant": "eps00500",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 5e-05,
+    "conditional": true
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W100-H01000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W100-H01000",
+    "variant": "eps05000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0005,
+    "conditional": true
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_PILOT",
+    "case": "W100-H01000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W100-H01000",
+    "variant": "eps10000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W100-H03000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H03000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W100-H05000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H05000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W100-H08000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H08000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W100-H10000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W100-H10000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W125-H01000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H01000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W125-H03000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H03000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W125-H05000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H05000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W125-H08000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H08000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W125-H10000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W125-H10000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W150-H01000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H01000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W150-H03000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H03000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W150-H05000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H05000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W150-H08000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H08000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps00100",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps00100",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 1e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps00500",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps00500",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 5e-05
+  },
+  {
+    "group": "E_COMMON",
+    "case": "W150-H10000",
+    "variant": "eps01000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.0001,
+    "conditional": true
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps05000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps05000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.0005
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps10000",
+    "form": "C1",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "minro",
+    "eps": 0.001
+  },
+  {
+    "group": "E_REST",
+    "case": "W150-H10000",
+    "variant": "eps10000",
+    "form": "C2",
+    "objective": "maxro",
+    "eps": 0.001
+  },
+  {
+    "group": "HARD",
+    "case": "W050-H01000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W050-H01000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W050-H03000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W050-H03000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W050-H05000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W050-H05000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W050-H08000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W050-H08000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W050-H10000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W050-H10000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W075-H01000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W075-H01000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W075-H03000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W075-H03000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W075-H05000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W075-H05000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W075-H08000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W075-H08000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W075-H10000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W075-H10000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W100-H01000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W100-H01000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W100-H03000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W100-H03000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W100-H05000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W100-H05000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W100-H08000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W100-H08000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W100-H10000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W100-H10000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W125-H01000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W125-H01000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W125-H03000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W125-H03000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W125-H05000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W125-H05000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W125-H08000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W125-H08000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W125-H10000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W125-H10000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W150-H01000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W150-H01000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W150-H03000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W150-H03000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W150-H05000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W150-H05000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W150-H08000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W150-H08000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "HARD",
+    "case": "W150-H10000",
+    "variant": "hard",
+    "form": "C3",
+    "objective": "feasible",
+    "fixed_archive": true,
+    "hard": true
+  },
+  {
+    "group": "HARD",
+    "case": "W150-H10000",
+    "variant": "hard",
+    "form": "C1",
+    "objective": "feasible",
+    "hard": true,
+    "conditional": true
+  },
+  {
+    "group": "P",
+    "case": "W100-H01000",
+    "variant": "A_H100",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 100
+  },
+  {
+    "group": "P",
+    "case": "W100-H01000",
+    "variant": "A_H250",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 250
+  },
+  {
+    "group": "P",
+    "case": "W100-H01000",
+    "variant": "A_H500",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 500
+  },
+  {
+    "group": "P",
+    "case": "W100-H01000",
+    "variant": "A_H1000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 1000
+  },
+  {
+    "group": "P",
+    "case": "W100-H01000",
+    "variant": "A_H1250",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 1250
+  },
+  {
+    "group": "P",
+    "case": "W100-H01000",
+    "variant": "A_H2500",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 2500
+  },
+  {
+    "group": "P",
+    "case": "W100-H01000",
+    "variant": "B_H13",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 13
+  },
+  {
+    "group": "P",
+    "case": "W100-H01000",
+    "variant": "B_H130",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 130
+  },
+  {
+    "group": "P",
+    "case": "W100-H01000",
+    "variant": "B_H1300",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 1300
+  },
+  {
+    "group": "P",
+    "case": "W100-H01000",
+    "variant": "B_H13000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 13000
+  },
+  {
+    "group": "P",
+    "case": "W100-H01000",
+    "variant": "B_H250000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 250000
+  },
+  {
+    "group": "P_LEX",
+    "case": "W100-H01000",
+    "variant": "lex_water",
+    "form": "C3",
+    "objective": "lex",
+    "fixed_archive": true,
+    "priority": "water"
+  },
+  {
+    "group": "P_LEX",
+    "case": "W100-H01000",
+    "variant": "lex_hydrogen",
+    "form": "C3",
+    "objective": "lex",
+    "fixed_archive": true,
+    "priority": "hydrogen"
+  },
+  {
+    "group": "P",
+    "case": "W100-H03000",
+    "variant": "A_H100",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 100
+  },
+  {
+    "group": "P",
+    "case": "W100-H03000",
+    "variant": "A_H250",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 250
+  },
+  {
+    "group": "P",
+    "case": "W100-H03000",
+    "variant": "A_H500",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 500
+  },
+  {
+    "group": "P",
+    "case": "W100-H03000",
+    "variant": "A_H1000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 1000
+  },
+  {
+    "group": "P",
+    "case": "W100-H03000",
+    "variant": "A_H1250",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 1250
+  },
+  {
+    "group": "P",
+    "case": "W100-H03000",
+    "variant": "A_H2500",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 2500
+  },
+  {
+    "group": "P",
+    "case": "W100-H03000",
+    "variant": "B_H13",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 13
+  },
+  {
+    "group": "P",
+    "case": "W100-H03000",
+    "variant": "B_H130",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 130
+  },
+  {
+    "group": "P",
+    "case": "W100-H03000",
+    "variant": "B_H1300",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 1300
+  },
+  {
+    "group": "P",
+    "case": "W100-H03000",
+    "variant": "B_H13000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 13000
+  },
+  {
+    "group": "P",
+    "case": "W100-H03000",
+    "variant": "B_H250000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 250000
+  },
+  {
+    "group": "P_LEX",
+    "case": "W100-H03000",
+    "variant": "lex_water",
+    "form": "C3",
+    "objective": "lex",
+    "fixed_archive": true,
+    "priority": "water"
+  },
+  {
+    "group": "P_LEX",
+    "case": "W100-H03000",
+    "variant": "lex_hydrogen",
+    "form": "C3",
+    "objective": "lex",
+    "fixed_archive": true,
+    "priority": "hydrogen"
+  },
+  {
+    "group": "P",
+    "case": "W100-H05000",
+    "variant": "A_H100",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 100
+  },
+  {
+    "group": "P",
+    "case": "W100-H05000",
+    "variant": "A_H250",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 250
+  },
+  {
+    "group": "P",
+    "case": "W100-H05000",
+    "variant": "A_H500",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 500
+  },
+  {
+    "group": "P",
+    "case": "W100-H05000",
+    "variant": "A_H1000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 1000
+  },
+  {
+    "group": "P",
+    "case": "W100-H05000",
+    "variant": "A_H1250",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 1250
+  },
+  {
+    "group": "P",
+    "case": "W100-H05000",
+    "variant": "A_H2500",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 2500
+  },
+  {
+    "group": "P",
+    "case": "W100-H05000",
+    "variant": "B_H13",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 13
+  },
+  {
+    "group": "P",
+    "case": "W100-H05000",
+    "variant": "B_H130",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 130
+  },
+  {
+    "group": "P",
+    "case": "W100-H05000",
+    "variant": "B_H1300",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 1300
+  },
+  {
+    "group": "P",
+    "case": "W100-H05000",
+    "variant": "B_H13000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 13000
+  },
+  {
+    "group": "P",
+    "case": "W100-H05000",
+    "variant": "B_H250000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 250000
+  },
+  {
+    "group": "P_LEX",
+    "case": "W100-H05000",
+    "variant": "lex_water",
+    "form": "C3",
+    "objective": "lex",
+    "fixed_archive": true,
+    "priority": "water"
+  },
+  {
+    "group": "P_LEX",
+    "case": "W100-H05000",
+    "variant": "lex_hydrogen",
+    "form": "C3",
+    "objective": "lex",
+    "fixed_archive": true,
+    "priority": "hydrogen"
+  },
+  {
+    "group": "P",
+    "case": "W050-H08000",
+    "variant": "A_H100",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 100
+  },
+  {
+    "group": "P",
+    "case": "W050-H08000",
+    "variant": "A_H250",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 250
+  },
+  {
+    "group": "P",
+    "case": "W050-H08000",
+    "variant": "A_H500",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 500
+  },
+  {
+    "group": "P",
+    "case": "W050-H08000",
+    "variant": "A_H1000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 1000
+  },
+  {
+    "group": "P",
+    "case": "W050-H08000",
+    "variant": "A_H1250",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 1250
+  },
+  {
+    "group": "P",
+    "case": "W050-H08000",
+    "variant": "A_H2500",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 2500
+  },
+  {
+    "group": "P",
+    "case": "W050-H08000",
+    "variant": "B_H13",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 13
+  },
+  {
+    "group": "P",
+    "case": "W050-H08000",
+    "variant": "B_H130",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 130
+  },
+  {
+    "group": "P",
+    "case": "W050-H08000",
+    "variant": "B_H1300",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 1300
+  },
+  {
+    "group": "P",
+    "case": "W050-H08000",
+    "variant": "B_H13000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 13000
+  },
+  {
+    "group": "P",
+    "case": "W050-H08000",
+    "variant": "B_H250000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 250000
+  },
+  {
+    "group": "P_LEX",
+    "case": "W050-H08000",
+    "variant": "lex_water",
+    "form": "C3",
+    "objective": "lex",
+    "fixed_archive": true,
+    "priority": "water"
+  },
+  {
+    "group": "P_LEX",
+    "case": "W050-H08000",
+    "variant": "lex_hydrogen",
+    "form": "C3",
+    "objective": "lex",
+    "fixed_archive": true,
+    "priority": "hydrogen"
+  },
+  {
+    "group": "P",
+    "case": "W050-H10000",
+    "variant": "A_H100",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 100
+  },
+  {
+    "group": "P",
+    "case": "W050-H10000",
+    "variant": "A_H250",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 250
+  },
+  {
+    "group": "P",
+    "case": "W050-H10000",
+    "variant": "A_H500",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 500
+  },
+  {
+    "group": "P",
+    "case": "W050-H10000",
+    "variant": "A_H1000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 1000
+  },
+  {
+    "group": "P",
+    "case": "W050-H10000",
+    "variant": "A_H1250",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 1250
+  },
+  {
+    "group": "P",
+    "case": "W050-H10000",
+    "variant": "A_H2500",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 2500
+  },
+  {
+    "group": "P",
+    "case": "W050-H10000",
+    "variant": "B_H13",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 13
+  },
+  {
+    "group": "P",
+    "case": "W050-H10000",
+    "variant": "B_H130",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 130
+  },
+  {
+    "group": "P",
+    "case": "W050-H10000",
+    "variant": "B_H1300",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 1300
+  },
+  {
+    "group": "P",
+    "case": "W050-H10000",
+    "variant": "B_H13000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 13000
+  },
+  {
+    "group": "P",
+    "case": "W050-H10000",
+    "variant": "B_H250000",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 250000
+  },
+  {
+    "group": "P_LEX",
+    "case": "W050-H10000",
+    "variant": "lex_water",
+    "form": "C3",
+    "objective": "lex",
+    "fixed_archive": true,
+    "priority": "water"
+  },
+  {
+    "group": "P_LEX",
+    "case": "W050-H10000",
+    "variant": "lex_hydrogen",
+    "form": "C3",
+    "objective": "lex",
+    "fixed_archive": true,
+    "priority": "hydrogen"
+  },
+  {
+    "group": "M",
+    "case": "W050-H08000",
+    "variant": "tank-only",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "tank-only"
+  },
+  {
+    "group": "M",
+    "case": "W050-H08000",
+    "variant": "ro-only",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "ro-only"
+  },
+  {
+    "group": "M",
+    "case": "W050-H08000",
+    "variant": "equal",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "equal"
+  },
+  {
+    "group": "M",
+    "case": "W050-H08000",
+    "variant": "independent",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "independent"
+  },
+  {
+    "group": "M",
+    "case": "W050-H08000",
+    "variant": "ro-only-min",
+    "form": "C3",
+    "objective": "minro",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "ro-only"
+  },
+  {
+    "group": "M",
+    "case": "W050-H08000",
+    "variant": "equal-min",
+    "form": "C3",
+    "objective": "multiplier",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "equal"
+  },
+  {
+    "group": "M",
+    "case": "W100-H03000",
+    "variant": "tank-only",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "tank-only"
+  },
+  {
+    "group": "M",
+    "case": "W100-H03000",
+    "variant": "ro-only",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "ro-only"
+  },
+  {
+    "group": "M",
+    "case": "W100-H03000",
+    "variant": "equal",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "equal"
+  },
+  {
+    "group": "M",
+    "case": "W100-H03000",
+    "variant": "independent",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "independent"
+  },
+  {
+    "group": "M",
+    "case": "W100-H03000",
+    "variant": "ro-only-min",
+    "form": "C3",
+    "objective": "minro",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "ro-only"
+  },
+  {
+    "group": "M",
+    "case": "W100-H03000",
+    "variant": "equal-min",
+    "form": "C3",
+    "objective": "multiplier",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "equal"
+  },
+  {
+    "group": "M",
+    "case": "W100-H05000",
+    "variant": "tank-only",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "tank-only"
+  },
+  {
+    "group": "M",
+    "case": "W100-H05000",
+    "variant": "ro-only",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "ro-only"
+  },
+  {
+    "group": "M",
+    "case": "W100-H05000",
+    "variant": "equal",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "equal"
+  },
+  {
+    "group": "M",
+    "case": "W100-H05000",
+    "variant": "independent",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "independent"
+  },
+  {
+    "group": "M",
+    "case": "W100-H05000",
+    "variant": "ro-only-min",
+    "form": "C3",
+    "objective": "minro",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "ro-only"
+  },
+  {
+    "group": "M",
+    "case": "W100-H05000",
+    "variant": "equal-min",
+    "form": "C3",
+    "objective": "multiplier",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "equal"
+  },
+  {
+    "group": "M",
+    "case": "W100-H08000",
+    "variant": "tank-only",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "tank-only"
+  },
+  {
+    "group": "M",
+    "case": "W100-H08000",
+    "variant": "ro-only",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "ro-only"
+  },
+  {
+    "group": "M",
+    "case": "W100-H08000",
+    "variant": "equal",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "equal"
+  },
+  {
+    "group": "M",
+    "case": "W100-H08000",
+    "variant": "independent",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "independent"
+  },
+  {
+    "group": "M",
+    "case": "W100-H08000",
+    "variant": "ro-only-min",
+    "form": "C3",
+    "objective": "minro",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "ro-only"
+  },
+  {
+    "group": "M",
+    "case": "W100-H08000",
+    "variant": "equal-min",
+    "form": "C3",
+    "objective": "multiplier",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "equal"
+  },
+  {
+    "group": "M",
+    "case": "W100-H10000",
+    "variant": "tank-only",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "tank-only"
+  },
+  {
+    "group": "M",
+    "case": "W100-H10000",
+    "variant": "ro-only",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "ro-only"
+  },
+  {
+    "group": "M",
+    "case": "W100-H10000",
+    "variant": "equal",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "equal"
+  },
+  {
+    "group": "M",
+    "case": "W100-H10000",
+    "variant": "independent",
+    "form": "C3",
+    "objective": "syscost",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "independent"
+  },
+  {
+    "group": "M",
+    "case": "W100-H10000",
+    "variant": "ro-only-min",
+    "form": "C3",
+    "objective": "minro",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "ro-only"
+  },
+  {
+    "group": "M",
+    "case": "W100-H10000",
+    "variant": "equal-min",
+    "form": "C3",
+    "objective": "multiplier",
+    "fixed_archive": true,
+    "hard": true,
+    "augment": "equal"
+  },
+  {
+    "group": "FIG",
+    "case": "W050-H08000",
+    "variant": "event1x",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 100,
+    "ch": 2500,
+    "water_scale": null
+  },
+  {
+    "group": "FIG",
+    "case": "W050-H08000",
+    "variant": "event100x",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 250000,
+    "water_scale": null
+  },
+  {
+    "group": "FIG",
+    "case": "W050-H08000",
+    "variant": "event_RO64p1",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 250000,
+    "water_scale": [
+      1.641,
+      1.0
+    ]
+  },
+  {
+    "group": "FIG",
+    "case": "W050-H08000",
+    "variant": "event_equal52p8",
+    "form": "C3",
+    "objective": "economic",
+    "fixed_archive": true,
+    "cw": 10000,
+    "ch": 250000,
+    "water_scale": [
+      1.528,
+      1.528
+    ]
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O1",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O1"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O1",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O1"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O1",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "ro_case": "O1"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O1",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "ro_case": "O1"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O2",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O2"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O2",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O2"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O2",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "ro_case": "O2"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O2",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "ro_case": "O2"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O3",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O3"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O3",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O3"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O3",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "ro_case": "O3"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O3",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "ro_case": "O3"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O4",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O4"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O4",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O4"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O4",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "ro_case": "O4"
+  },
+  {
+    "group": "S_RO",
+    "case": "W100-H01000",
+    "variant": "O4",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "ro_case": "O4"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O1",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O1"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O1",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O1"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O1",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "ro_case": "O1"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O1",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "ro_case": "O1"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O2",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O2"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O2",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O2"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O2",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "ro_case": "O2"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O2",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "ro_case": "O2"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O3",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O3"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O3",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O3"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O3",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "ro_case": "O3"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O3",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "ro_case": "O3"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O4",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O4"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O4",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "ro_case": "O4"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O4",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "ro_case": "O4"
+  },
+  {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O4",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "ro_case": "O4"
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "40",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 40
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "40",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 40
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "40",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "tank_price": 40
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "40",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "tank_price": 40
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "160",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 160
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "160",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 160
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "160",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "tank_price": 160
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "160",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "tank_price": 160
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "320",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 320
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "320",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 320
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "320",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "tank_price": 320
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "320",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "tank_price": 320
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "800",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 800
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "800",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 800
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "800",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "tank_price": 800
+  },
+  {
+    "group": "S_TANK",
+    "case": "W100-H01000",
+    "variant": "800",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "tank_price": 800
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "40",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 40
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "40",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 40
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "40",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "tank_price": 40
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "40",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "tank_price": 40
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "160",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 160
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "160",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 160
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "160",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "tank_price": 160
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "160",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "tank_price": 160
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "320",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 320
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "320",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 320
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "320",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "tank_price": 320
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "320",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "tank_price": 320
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "800",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 800
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "800",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "tank_price": 800
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "800",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "tank_price": 800
+  },
+  {
+    "group": "S_TANK",
+    "case": "W050-H08000",
+    "variant": "800",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "tank_price": 800
+  },
+  {
+    "group": "S_PCC",
+    "case": "W100-H01000",
+    "variant": "1p0",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "pcc": 1.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W100-H01000",
+    "variant": "1p0",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "pcc": 1.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W100-H01000",
+    "variant": "1p0",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "pcc": 1.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W100-H01000",
+    "variant": "1p0",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "pcc": 1.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W100-H01000",
+    "variant": "2p0",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "pcc": 2.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W100-H01000",
+    "variant": "2p0",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "pcc": 2.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W100-H01000",
+    "variant": "2p0",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "pcc": 2.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W100-H01000",
+    "variant": "2p0",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "pcc": 2.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W050-H08000",
+    "variant": "1p0",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "pcc": 1.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W050-H08000",
+    "variant": "1p0",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "pcc": 1.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W050-H08000",
+    "variant": "1p0",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "pcc": 1.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W050-H08000",
+    "variant": "1p0",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "pcc": 1.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W050-H08000",
+    "variant": "2p0",
+    "form": "C1",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "pcc": 2.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W050-H08000",
+    "variant": "2p0",
+    "form": "C2",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": false,
+    "pcc": 2.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W050-H08000",
+    "variant": "2p0",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "derived_C2": true,
+    "pcc": 2.0
+  },
+  {
+    "group": "S_PCC",
+    "case": "W050-H08000",
+    "variant": "2p0",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "pcc": 2.0
+  },
+  {
+    "group": "S_OPTIONAL",
+    "case": "W100-H01000",
+    "variant": "EL55",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "fixed_archive": true,
+    "el": 55
+  },
+  {
+    "group": "S_OPTIONAL",
+    "case": "W100-H01000",
+    "variant": "EL55",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "fixed_archive": true,
+    "el": 55
+  },
+  {
+    "group": "S_OPTIONAL",
+    "case": "W100-H01000",
+    "variant": "EL60",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "fixed_archive": true,
+    "el": 60
+  },
+  {
+    "group": "S_OPTIONAL",
+    "case": "W100-H01000",
+    "variant": "EL60",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "fixed_archive": true,
+    "el": 60
+  },
+  {
+    "group": "S_OPTIONAL",
+    "case": "W050-H08000",
+    "variant": "EL55",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "fixed_archive": true,
+    "el": 55
+  },
+  {
+    "group": "S_OPTIONAL",
+    "case": "W050-H08000",
+    "variant": "EL55",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "fixed_archive": true,
+    "el": 55
+  },
+  {
+    "group": "S_OPTIONAL",
+    "case": "W050-H08000",
+    "variant": "EL60",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "fixed_archive": true,
+    "el": 60
+  },
+  {
+    "group": "S_OPTIONAL",
+    "case": "W050-H08000",
+    "variant": "EL60",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "fixed_archive": true,
+    "el": 60
+  },
+  {
+    "group": "S_OPTIONAL",
+    "case": "W050-H08000",
+    "variant": "DG_curve",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "fixed_archive": true,
+    "dg_curve": true
+  },
+  {
+    "group": "S_OPTIONAL",
+    "case": "W050-H08000",
+    "variant": "DG_curve",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "fixed_archive": true,
+    "dg_curve": true
+  },
+  {
+    "group": "S_OPTIONAL",
+    "case": "W050-H08000",
+    "variant": "BESS85",
+    "form": "C3",
+    "objective": "economic",
+    "hard": false,
+    "fixed_archive": true,
+    "bess_eta": 0.9219544457292888
+  },
+  {
+    "group": "S_OPTIONAL",
+    "case": "W050-H08000",
+    "variant": "BESS85",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "fixed_archive": true,
+    "bess_eta": 0.9219544457292888
+  }
+]

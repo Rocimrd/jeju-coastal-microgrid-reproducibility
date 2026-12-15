@@ -1,0 +1,34 @@
+{
+  "classification": "ANALYTICAL_INFEASIBLE",
+  "job": {
+    "group": "S_RO",
+    "case": "W050-H08000",
+    "variant": "O1",
+    "form": "C3",
+    "objective": "feasible",
+    "hard": true,
+    "derived_C2": true,
+    "ro_case": "O1"
+  },
+  "fixed_capacities": [
+    74.50592064419621,
+    27.498039617848736,
+    1.3954210056089948,
+    5.033067582498305,
+    49.60412302787262,
+    1176.5961109045102,
+    44.033584213795244,
+    45766.374136137645,
+    0.5898115505516011
+  ],
+  "interval_0based_halfopen": [
+    4254,
+    5853
+  ],
+  "cumulative_overload_m3": 4762.904965245585,
+  "storage_margin_m3": 1624.1512203953591,
+  "unserved_water_equiv_lower_bound_m3": 3138.743744850226,
+  "guard_m3": 0.01,
+  "reason": "necessary combined water/H2 stock balance violated even with relaxed electric power and zero FC consumption",
+  "dependency": "S_RO__W050-H08000__O1__C2__economic"
+}

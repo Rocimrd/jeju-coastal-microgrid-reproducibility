@@ -1,0 +1,95 @@
+{
+  "local_load_revision": {
+    "modified": true,
+    "reason": "A local composite profile was used because direct scaling of the Jeju-wide profile reduces local peak and ramp variation.",
+    "target_peak_MW": 5.0,
+    "target_mean_MW": 2.6499999999999995,
+    "target_load_factor": 0.5299999999999999,
+    "original_mean_MW": 3.2186153750308515,
+    "original_load_factor": 0.6437230750061703,
+    "components": [
+      "residential morning/evening",
+      "commercial/daytime",
+      "water-correlated pumping",
+      "tourism/seasonal/weekend",
+      "EV evening",
+      "Jeju-wide reference residual shape"
+    ]
+  },
+  "water_profile_finalization": {
+    "modified": true,
+    "reason": "The normalized water-demand shape was adjusted to reduce the midday peak and high early-morning values.",
+    "method": "The normalized hourly fractions were replaced while preserving the daily and annual totals.",
+    "daily_total_preserved": true,
+    "annual_total_preserved": true,
+    "max_daily_total_error_m3": 2.2737367544323206e-13,
+    "profile_table_file": "water_profile_old_vs_final.csv"
+  },
+  "site_and_scale": {
+    "target_peak_load_MW": 5.0,
+    "jeju_load_peak_MW_after_imputation": 1141.321,
+    "electric_load_scale_factor": 0.004380888461703588,
+    "water_scenario": "S2000_m3day",
+    "water_base_m3_day": 2000.0,
+    "exchange_rate_KRW_per_USD": 1422.0,
+    "local_coastal_load_mean_MW": 2.6499999999999995,
+    "local_coastal_load_factor": 0.5299999999999999,
+    "electric_load_source": "synthetic local coastal composite load derived from Jeju-wide scaled reference plus residential/commercial/tourism/pumping/EV-shaped components",
+    "v21_electric_mean_MW": 2.65,
+    "v21_electric_peak_MW": 5.0,
+    "v21_water_mean_m3_day": 2000.0000000000002,
+    "v21_h2_mean_kg_day": 1000.0,
+    "v21_input_file": "timeseries_2025_final_refined_coastal_h2hub_v21_2.csv"
+  },
+  "shortage_and_policy": {
+    "freshwater_shortage_penalty_USD_per_m3": 100.0,
+    "carbon_tax_base_USD_per_tCO2": 150.0,
+    "carbon_tax_sweep_USD_per_tCO2": [
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "carbon_cap_ratio_sweep_vs_C7": [
+      1.0,
+      0.9,
+      0.8,
+      0.7,
+      0.6,
+      0.5
+    ],
+    "carbon_cap_excess_penalty_USD_per_tCO2": 300.0,
+    "hydrogen_shortage_penalty_USD_per_kg": 2500.0,
+    "principal_result_carbon_tax_USD_per_tCO2": 150.0,
+    "principal_symmetric_PCC_limit_MW": 1.5
+  },
+  "ro": {
+    "SEC_kWh_per_m3": 2.864,
+    "capex_USD_per_m3_day": 1500.0,
+    "capex_USD_per_m3_h": 36000.0,
+    "fixed_om_fraction_of_capex_per_yr": 0.0,
+    "variable_om_USD_per_m3": 0.35,
+    "lifetime_yr": 25,
+    "source_note": "RO planning values used in the model: 2.864 kWh/m3 SEC, 1500 USD/(m3/day) CAPEX, and 0.35 USD/m3 variable O&M."
+  },
+  "water_tank": {
+    "capex_USD_per_m3": 80.0,
+    "fixed_om_fraction_of_capex_per_yr": 0.01,
+    "variable_om_USD_per_m3": 0.0,
+    "lifetime_yr": 30,
+    "level_min": 0.1,
+    "level_max": 1.0,
+    "level_initial": 0.5,
+    "source_note": "Planning value from the cited literature."
+  },
+  "electrolyzer": {
+    "kappa_EL_kWh_per_kgH2": 49.9,
+    "rho_EL_m3_per_kgH2": 0.013,
+    "capex_USD_per_kW": 1000.0,
+    "fixed_om_fraction_of_capex_per_yr": 0.02,
+    "variable_om_USD_per_MWh": 0.0,
+    "lifetime_yr": 20,
+    "source_note": "Commercial PEM electrolyzer product data: 13 L/kg-H2 feedwater and 49.9 kWh/kg-H2 electricity use."
+  }
+}

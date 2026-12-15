@@ -1,5 +1,7 @@
 # Reproducibility status
 
+## Historical v1.1.1 evidence (retained)
+
 | Item | Status | Evidence |
 |---|---|---|
 | Final 8,760-h input and parameter files | Provided | `data/`, `software/` |
@@ -12,3 +14,16 @@
 | Near-optimal range relation | 3 separated, 22 overlapping | Table S1 |
 | Revised SI machine-readable numbering | Complete | Data S1-S11, Tables S1-S4 |
 | One-command regeneration of every paper scenario | Not claimed | `FULL_REPRODUCTION_SCOPE.md` |
+
+
+## Extended v1.2.0 evidence
+
+| Item | Evidence |
+|---|---|
+| Frozen Python model, exact model inputs and import dependencies | `analysis/revision_2026/frozen_model/` |
+| 1,284 raw execution files | `analysis/revision_2026/raw_evidence/` |
+| Original numerical evidence and byte-level provenance | `analysis/revision_2026/source_provenance.csv` |
+| Current data-to-results map | `analysis/revision_2026/paper_evidence_map.csv` |
+| Stored solution feasibility, dispatch and summary checking | `analysis/revision_2026/verify_revision.py` |
+| Optional single-record rerun (CPLEX 22.1.2 required) | `analysis/revision_2026/replay_saved_case.py` |
+| Automated regeneration of every optimization case | Not claimed |

@@ -2,7 +2,19 @@
 
 This repository contains processed data, model inputs, C++ source/build files, machine-readable results, selected hourly outputs, and validation materials for the study of omitted electrolyzer-feedwater coupling in a renewable coastal microgrid.
 
-Release `v1.1.1` corrects citation/release metadata and makes checksum verification independent of LF/CRLF text line endings. Numerical data, optimization source, diagnostic results, and validation evidence are unchanged.
+Release `v1.2.0` adds extended numerical evidence, recorded solver outputs, the frozen Python matrix implementation, and a solver-free stored-solution verification workflow. All pre-existing numerical data, C++ code, diagnostic outputs, and historical evidence from v1.1.1 are preserved. The older `paper_data/` numbering remains historical.
+
+## Extended data and checks in v1.2.0
+
+Start with [the extended evidence guide](analysis/revision_2026/README.md) and [the current figure/table evidence map](analysis/revision_2026/paper_evidence_map.csv). The extended evidence covers the full demand matrix, hard-service feasibility, economic allowances and verified common RO ratings, sequential service priorities, water-side recovery at equal service, and matched high-burden sensitivities.
+
+To check the saved results without an optimization solver, install NumPy, pandas and SciPy and run:
+
+```bash
+python analysis/revision_2026/verify_revision.py
+```
+
+The historical v1.1.1 diagnostic commands described below are retained for their original scope.
 
 ## Model formulations
 
@@ -63,6 +75,6 @@ IBM ILOG CPLEX Optimization Studio 22.1.2 is required to compile and execute the
 
 ## Citation and licenses
 
-This is release `v1.1.1`. The all-versions Zenodo DOI is `10.5281/zenodo.21846587`. After Zenodo archives `v1.1.1`, use its version-specific DOI when an exact immutable snapshot is required.
+The all-versions Zenodo DOI is `10.5281/zenodo.21846587`. The preceding release v1.1.1 is archived at `10.5281/zenodo.21973026`. Cite the version-specific DOI assigned by Zenodo for the exact release used; the preceding DOI does not identify v1.2.0.
 
 Citation metadata are provided in `CITATION.cff`. Source code and checking scripts are released under the MIT License. Processed research data and analysis outputs are released under CC BY 4.0 as described in `DATA_LICENSE.txt`. Third-party source data remain subject to their original providers' terms.

@@ -1,0 +1,5 @@
+numpy
+pandas
+scipy
+# cplex Python API must be provided by the user's licensed IBM ILOG CPLEX 22.1.2 installation.
+# Do not automatically replace it with a different version.

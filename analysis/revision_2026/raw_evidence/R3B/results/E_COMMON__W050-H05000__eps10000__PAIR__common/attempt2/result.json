@@ -1,0 +1,76 @@
+{
+  "backend": "cplex",
+  "version": "22.1.2.0",
+  "settings": {
+    "time_limit": 14400,
+    "threads": 4,
+    "deterministic_parallel": 1,
+    "seed": 42,
+    "mipgap": 1e-06,
+    "absmipgap": 1e-06,
+    "epint": 1e-08,
+    "eprhs": 1e-08
+  },
+  "solver_status": "UNRESOLVED",
+  "message": "aborted, no integer solution",
+  "runtime_s": 0.8512644000002183,
+  "incumbent": null,
+  "solver_reported_objective": null,
+  "objective_rebuild_error": null,
+  "best_bound": null,
+  "relative_gap": null,
+  "residual": null,
+  "classification": "UNRESOLVED",
+  "objective_kind": "feasible",
+  "meta": {
+    "common": true
+  },
+  "dimensions": [
+    490573,
+    438018,
+    1434686
+  ],
+  "source_hash": "3acfea85afe0f472c571bda2d5d383e4d67648f0224369becb0bddd1149ba178",
+  "input_hash": "1cab7621e437fe2e6c9ac453da6ea8df991cc3b18f5b3bb6f3e44b00338b333b",
+  "parameter_hash": "31ccda915f3a5a184e09d43ec838d93af37c67c15f35f94690659bf51cbbc74b",
+  "job": {
+    "group": "E_COMMON",
+    "case": "W050-H05000",
+    "variant": "eps10000",
+    "form": "PAIR",
+    "objective": "common",
+    "eps": 0.001,
+    "conditional": true
+  },
+  "caps": [
+    {
+      "U": 11991483.3691351,
+      "L_raw": 11991483.3691349,
+      "L_conservative": 11991483.368134899,
+      "epsilon": 0.001,
+      "C_U": 12003474.852504235,
+      "C_L": 12003474.851503033,
+      "absolute_slack": 11991.483369135101
+    },
+    {
+      "U": 11969966.2987637,
+      "L_raw": 11969966.2987661,
+      "L_conservative": 11969966.2977637,
+      "epsilon": 0.001,
+      "C_U": 11981936.265062463,
+      "C_L": 11981936.264061462,
+      "absolute_slack": 11969.9662987637
+    }
+  ],
+  "ranges": [
+    [
+      49.173475215386134,
+      61.99814962310385
+    ],
+    [
+      46.03485588881635,
+      58.73475066421522
+    ]
+  ],
+  "attempt": 2
+}

@@ -1,0 +1,14 @@
+paper_location,processed_data_files_or_witness_dir,scope
+Main Fig. 4,Data_S1_Final_Annual_Profiles.csv; input_profile_statistics.csv; profile_provenance_active.json,Annual profiles
+Main Fig. 5,base_full_coupled.csv; Data_S2_Representative_Period_Selection.csv,Representative operation
+Main Fig. 6 / Supplementary Tables S6-S8,core25_cross_evidence.csv; hard_service_50.csv,Demand matrix and simultaneous-service proof
+Main Fig. 7 / Supplementary Tables S1 and S5-S7,epsilon_all_tested_extrema_78.csv; epsilon_pair_ranges_39.csv; tight_BASE_50.json; common_witness_R3B.json; common_construction_R3B.json; witnesses/,Envelopes and verified common ratings
+Main Tables 3 and 4 / Figs. 8-9,representative_cost_decomposition.csv; high_coupling_full_coupled.csv; high_coupling_decoupled_sizing.csv; high_coupling_fixed_capacity_re_evaluation.csv; frozen_model/archive/tight_base.json,Selected condition economic and chronological operating evidence
+Main Fig. 10 / Supplementary Table S9,relative_penalty_55_normalized.csv; priority_lex_final_10.csv; priority_lex_all_30_stages.csv,Priority and shortage sensitivity
+Main Fig. 11 / Supplementary Table S10,equal_service_recovery_20.csv,Equal-service recovery
+Main Fig. 12,Data_S8_Feedwater_Sensitivity.csv; Data_S9_H2_Profile_Sensitivity.csv,Feedwater and external hydrogen profile sensitivity
+Main Table 5 / Supplementary Section S16,matched_high_burden_sensitivity_4.csv; sensitivity_analytical_proofs_3.csv; frozen_model/src/model.py,RO operating restrictions and tank cost and PCC capacity
+Supplementary Fig. S1,figS1_new_121_hour_data.csv; figS1_new_provenance.csv,Archived plotted time window and witness provenance
+Supplementary Fig. S2,Data_S11_PCC_Carbon_Grid.csv,PCC and carbon grid
+Supplementary Fig. S3,core25_cross_evidence.csv,Re-evaluated penalized objective
+Supplementary Fig. S4 / Tables S2-S4,Table_S2_RO_Only_and_Proportional_Augmentation.csv; Table_S3_Independent_RO_WaterTank_Augmentation.csv; Data_S10_Absolute_Penalty_Scaling.csv,Earlier augmentation and common weight scaling evidence; full prior augmentation inputs/results also in root paper_data/ and results/
